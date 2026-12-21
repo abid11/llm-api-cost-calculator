@@ -1,0 +1,6 @@
+{
+  "name": "LLM API Cost Calculator",
+  "description": "Client-side LLM API cost calculator to compare monthly and yearly pricing across OpenAI GPT, Anthropic Claude, Google Gemini, and open models with prompt caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
