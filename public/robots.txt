@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://llm-api-cost-calculator-one.vercel.app/sitemap.xml
